@@ -1,0 +1,98 @@
+{
+  "source": "Pok\u00e9Wallet API",
+  "window": {
+    "from": "2020-11-30",
+    "to_set": "Delta Reign (DLR)",
+    "to_date": "2026-11-06"
+  },
+  "collector": "Edgar Soberon <edgar.soberonmunoz@colorado.edu>",
+  "user_agent": "WebDataScience/1.0 (edgar.soberonmunoz@colorado.edu)",
+  "collected_at_utc": "2026-11-30T17:23:12.855151+00:00",
+  "n_cards_raw": 1751,
+  "sets": [
+    {
+      "name": "SWSH06: Chilling Reign",
+      "set_code": "SWSH06",
+      "set_id": "2807",
+      "release_date": "18th June, 2021",
+      "card_count": 233
+    },
+    {
+      "name": "SWSH08: Fusion Strike",
+      "set_code": "SWSH08",
+      "set_id": "2906",
+      "release_date": "12th November, 2021",
+      "card_count": 284
+    },
+    {
+      "name": "SWSH12: Silver Tempest",
+      "set_code": "SWSH12",
+      "set_id": "3170",
+      "release_date": "11th November, 2022",
+      "card_count": 215
+    },
+    {
+      "name": "Crown Zenith",
+      "set_code": "CRZ",
+      "set_id": "17688",
+      "release_date": "20th January, 2023",
+      "card_count": 160
+    },
+    {
+      "name": "SV01: Scarlet & Violet Base Set",
+      "set_code": "SVI",
+      "set_id": "22873",
+      "release_date": "31st March, 2023",
+      "card_count": 258
+    },
+    {
+      "name": "SV03: Obsidian Flames",
+      "set_code": "OBF",
+      "set_id": "23228",
+      "release_date": "11th August, 2023",
+      "card_count": 230
+    },
+    {
+      "name": "SV04: Paradox Rift",
+      "set_code": "PAR",
+      "set_id": "23286",
+      "release_date": "3rd November, 2023",
+      "card_count": 266
+    },
+    {
+      "name": "SV08: Surging Sparks",
+      "set_code": "SSP",
+      "set_id": "23651",
+      "release_date": "8th November, 2024",
+      "card_count": 252
+    },
+    {
+      "name": "SV: Prismatic Evolutions",
+      "set_code": "PRE",
+      "set_id": "23821",
+      "release_date": "17th January, 2025",
+      "card_count": 348
+    },
+    {
+      "name": "SV10: Destined Rivals",
+      "set_code": "DRI",
+      "set_id": "24269",
+      "release_date": "30th May, 2025",
+      "card_count": 244
+    },
+    {
+      "name": "Pitch Black",
+      "set_code": "PBL",
+      "set_id": "24688",
+      "release_date": "17th June 2026",
+      "card_count": 125
+    },
+    {
+      "name": "Delta Reign",
+      "set_code": "DLR",
+      "set_id": "24831",
+      "release_date": "6th November, 2026",
+      "card_count": 141
+    }
+  ]
+}

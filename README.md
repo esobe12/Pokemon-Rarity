@@ -2,75 +2,87 @@
 
 **Edgar Soberon** · INFO 4617 Final Project
 
-**Research question:** To what extent are Pokémon card rarity and age associated with their current market value? I explore whether cards from older sets have higher prices and whether rarity explains price differences compared with cards in newer sets. Using a PokéWallet API snapshot of English cards with TCGPlayer market prices, I clean the data into a tidy table and compare median prices by rarity and release era, plus the age–price relationship. I expect rarer cards to sell for more than common cards, but I do not expect age alone to be the strongest predictor.
+**Research question:** To what extent are Pokémon card rarity and age associated with their current market value? I explore whether cards from older sets have higher prices and whether rarity explains price differences compared with cards in newer sets. Using PokéWallet API snapshots of English cards with current TCGPlayer market prices, I clean tidy tables and compare median prices by rarity and release era, plus the age–price relationship. I expect rarer cards to sell for more than common cards, but I do not expect age alone to be the strongest predictor.
 
 ## Repository contents
 
 | Path | Purpose |
 |------|---------|
 | [`proposal.md`](proposal.md) | Research proposal |
-| [`analysis.ipynb`](analysis.ipynb) | Analysis notebook (PokéWallet collect → clean → results; outputs saved) |
-| [`figures/rarity_age_vs_price.png`](figures/rarity_age_vs_price.png) | Main figure for this week |
-| [`data/`](data/) | Raw snapshot, cleaned table, sample, dictionary |
+| [`analysis_modern_sets.ipynb`](analysis_modern_sets.ipynb) | Modern-sets analysis (last ~6 years → Delta Reign) |
+| [`analysis.ipynb`](analysis.ipynb) | Earlier PokéWallet notebook |
+| [`figures/rarity_age_vs_price_modern.png`](figures/rarity_age_vs_price_modern.png) | Main modern-sets figure |
+| [`data/`](data/) | Raw snapshots, cleaned tables, samples, dictionary |
 | [`report.md`](report.md) | Written report draft |
 | [`requirements.txt`](requirements.txt) | Python dependencies |
-| [`collect.py`](collect.py) / [`clean.py`](clean.py) | Earlier TCGdex collect/clean scripts (still reproducible) |
 
 ## Data
 
-**Primary source (analysis week):** [PokéWallet API](https://pokewallet.io/api-docs) (`https://api.pokewallet.io`). Auth via `X-API-Key` from local env var `PokeEDU_KEY`. Requests use User-Agent `WebDataScience/1.0 (edgar.soberonmunoz@colorado.edu)` with pauses between calls.
+**Source:** [PokéWallet API](https://pokewallet.io/api-docs) (`https://api.pokewallet.io`). Auth via `X-API-Key` / env var `PokeEDU_KEY`. User-Agent: `WebDataScience/1.0 (edgar.soberonmunoz@colorado.edu)` with pauses between requests.
 
-**Collected:** 2026-11-16 (UTC), one-time snapshot.
+### Modern window (primary for age comparison)
 
-**How many records:**
-- **569** raw card records in [`data/raw_pokewallet/`](data/raw_pokewallet/) (`cards_raw.json`, per-set search JSON, `sets.json`, `manifest.json`).
-- **568** cleaned rows in [`data/processed/cards_clean_pokewallet.csv`](data/processed/cards_clean_pokewallet.csv) after requiring rarity, release date, and a positive TCGPlayer `market_price` (sealed products excluded).
-- **25**-row sample: [`data/sample/cards_clean_pokewallet_sample.csv`](data/sample/cards_clean_pokewallet_sample.csv).
-- Field definitions: [`data/data_dictionary.md`](data/data_dictionary.md).
+**Collected:** 2026-11-30 (UTC). English main expansions from ~**6 years ago through Delta Reign (`DLR`)**.
 
-**What is in / out of the repo:**
-- **In repo:** PokéWallet raw JSON + cleaned/sample CSVs + figure + notebook with outputs. No seller/personal information—only card catalog and market-price fields. API keys are **not** committed (`.env` is gitignored).
-- **Also in repo (earlier week):** TCGdex snapshot under [`data/raw/`](data/raw/) and [`data/processed/cards_clean.csv`](data/processed/cards_clean.csv).
+**Sets in the cleaned table (11):** Chilling Reign, Fusion Strike, Silver Tempest, Crown Zenith, Scarlet & Violet Base, Obsidian Flames, Paradox Rift, Surging Sparks, Destined Rivals, Pitch Black, Delta Reign.
+
+**Counts:**
+- **1,751** raw/cleaned card rows with positive TCGPlayer `market_price` in [`data/processed/cards_clean_pokewallet_modern.csv`](data/processed/cards_clean_pokewallet_modern.csv)
+- Raw JSON under [`data/raw_pokewallet_modern/`](data/raw_pokewallet_modern/)
+- Sample: [`data/sample/cards_clean_pokewallet_modern_sample.csv`](data/sample/cards_clean_pokewallet_modern_sample.csv)
+
+### Earlier snapshots (still in repo)
+
+- Vintage-heavy PokéWallet pull (2026-11-16): [`data/raw_pokewallet/`](data/raw_pokewallet/), [`data/processed/cards_clean_pokewallet.csv`](data/processed/cards_clean_pokewallet.csv)
+- TCGdex pull: [`data/raw/`](data/raw/), [`data/processed/cards_clean.csv`](data/processed/cards_clean.csv)
+
+API keys are **not** committed (`.env` gitignored). No seller/personal data—only card catalog and market prices.
 
 ## Methods
 
-1. **Collect:** `GET /sets`, keep English sets (`language == "eng"`), then page `GET /search?q=<set_code>` for chosen expansions (docs: search returns TCGPlayer prices; `/sets/:setCode` listings have empty `prices`). Polite pauses + rate-limit handling.
-2. **Clean:** flatten nested `tcgplayer.prices`, take a positive `market_price`, derive `age_years` from set `release_date`, drop incomplete rows, bucket rarities (`Common`, `Uncommon`, `Rare`, `Ultra+`, `Secret/Special`) and eras.
-3. **Analyze:** counts; **median USD price by rarity bucket** and **by release era**; Spearman correlation of age vs price (and vs log10 price); save a two-panel figure.
-
-Reproduce:
+1. **Collect:** `GET /sets`, select English main sets in the target window (forced codes through `DLR`), then page `GET /search?q=<set_code>` for current TCGPlayer prices.
+2. **Clean:** keep cards (drop sealed), require rarity + release date + positive `market_price`, derive `age_years`, bucket rarity and age bands.
+3. **Analyze:** median price by rarity and by age band; Spearman age–price correlation; save figure.
 
 ```bash
-cp .env.example .env   # set PokeEDU_KEY=pk_live_...
+cp .env.example .env   # PokeEDU_KEY=pk_live_...
 pip install -r requirements.txt
-jupyter notebook analysis.ipynb   # Restart → Run All
+jupyter notebook analysis_modern_sets.ipynb
 ```
 
 ## Findings
 
-Preliminary results from the 2026-11-16 PokéWallet snapshot (**n = 568** cards with prices):
+### Modern sets (≤6 years through Delta Reign) — n = 1,751
 
 | Rarity bucket | n | Median market price (USD) |
 |---------------|---|---------------------------|
-| Common | 194 | 0.94 |
-| Uncommon | 171 | 1.49 |
-| Ultra+ | 23 | 4.08 |
-| Secret/Special | 14 | 15.18 |
-| Rare | 166 | 27.70 |
+| Common | 626 | 0.25 |
+| Uncommon | 439 | 0.27 |
+| Rare | 254 | 0.33 |
+| Ultra+ | 303 | 1.34 |
+| Secret/Special | 124 | 7.78 |
 
-- **Rarity:** Medians rise from Common/Uncommon into higher-rarity groups. In this snapshot the **Rare** bucket (including many vintage holo rares) has the highest median, above Secret/Special and Ultra+—so rarity matters, but label buckets are uneven and vintage holos dominate the “Rare” group.
-- **Age:** All cleaned rows fall in the **20+ years** era (ages ≈ 26.7–27.9 years), so this run does **not** yet compare old vs new sets cleanly. Spearman correlation of age vs price is ≈ **0.00** within this narrow age band.
-- **Interpretation:** Part of the research question is answered on **rarity** (higher-rarity groups tend to price above commons/uncommons). The **age** comparison is inconclusive until later sets with correct, varied release dates are included (some PokéWallet set dates look unreliable—for example names like “SM Base Set” / “XY Base Set” arrived with 1999 dates). For the next analysis, I will run data to get newer sets included such as "Pitch Black, Delta Reign, Destined Rivals, and Pitch Black". This run was older sets primarily and raw ungraded prices. For the final comparison, I will include the graded trading value and raw traded value to see how graded and raw values differ as well.
+| Age band | n | Median market price (USD) |
+|----------|---|---------------------------|
+| under 1 year | 266 | 0.27 |
+| 1–3 years | 261 | 0.28 |
+| 3–5 years | 830 | 0.30 |
+| 5–6 years | 394 | 0.37 |
 
-**Figure:** [`figures/rarity_age_vs_price.png`](figures/rarity_age_vs_price.png)  
-**Caption:** Median TCGPlayer market price differs sharply by rarity bucket, while age vs price is weak/noisy in this vintage-heavy snapshot—consistent with rarity mattering more than age alone so far.
+- **Rarity:** Clear step-up in **current** median price from Common/Uncommon/Rare into Ultra+ and especially Secret/Special—supports rarity associating with market value.
+- **Age:** Within this modern window, median prices by age band are similar (about $0.27–$0.37). Spearman correlation of age vs price is about **0.22** (weak positive)—age alone is not a strong predictor compared with rarity.
+- **Interpretation:** With Surging Sparks, Pitch Black, Delta Reign, and other recent main sets included, the pattern matches the proposal expectation: **rarity matters more than age** for present-day market value.
+
+**Figure:** [`figures/rarity_age_vs_price_modern.png`](figures/rarity_age_vs_price_modern.png)  
+**Caption:** For English main sets from the last ~6 years through Delta Reign, median current market price rises across rarity buckets, while age vs price is only weakly related.
+
+### Earlier vintage snapshot (context)
+
+The 2026-11-16 pull was almost all 20+ year-old WOTC-era cards, so it could not compare old vs new eras. Kept in the repo for transparency; the modern window above is the better test of the age question.
 
 ## How to reproduce
 
 ```bash
 pip install -r requirements.txt
-# Optional earlier TCGdex path:
-python collect.py && python clean.py
-# PokéWallet analysis path:
-jupyter notebook analysis.ipynb
+jupyter notebook analysis_modern_sets.ipynb
 ```

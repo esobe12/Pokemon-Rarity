@@ -1,6 +1,14 @@
 # Data dictionary — cleaned Pokémon TCG tables
 
-## PokéWallet analysis table (this week)
+## PokéWallet modern table (primary)
+
+Files:
+- [`processed/cards_clean_pokewallet_modern.csv`](processed/cards_clean_pokewallet_modern.csv)
+- [`sample/cards_clean_pokewallet_modern_sample.csv`](sample/cards_clean_pokewallet_modern_sample.csv)
+
+Same columns as below; covers English main sets from ~6 years ago through Delta Reign.
+
+## PokéWallet earlier table
 
 Files:
 - [`processed/cards_clean_pokewallet.csv`](processed/cards_clean_pokewallet.csv)
