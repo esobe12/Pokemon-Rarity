@@ -4,6 +4,7 @@
 
 - `top5_age_vs_price.png` — age vs log10 price for the 5 highest-priced cards in each set
 - `top5_rarity_mix.png` — rarity-bucket mix among those top-5 cards, by cohort
+- `top5_scatter_by_cohort.png` — age vs log10 price, colored by Vintage/Modern
 
 ## Comparison (full cohorts)
 
