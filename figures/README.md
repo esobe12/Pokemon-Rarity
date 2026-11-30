@@ -1,11 +1,17 @@
 # Figures
 
-## `rarity_age_vs_price_modern.png`
+## Comparison (vintage vs modern)
 
-Two-panel figure for English main sets from ~6 years ago through Delta Reign.
+- `compare_age_vs_price_old_new.png` — combined age vs log-price scatter by cohort
+- `compare_age_vs_price_panels.png` — within-cohort scatters with trend lines
+- `compare_age_vs_price_by_rarity.png` — age vs price colored by rarity bucket
 
-**Caption:** For English main sets from the last ~6 years through Delta Reign, median current market price rises across rarity buckets, while age vs price is only weakly related.
+**Note:** Points form vertical stacks because age is set-level (all cards in a set share one release date).
 
-## `rarity_age_vs_price.png`
+## Modern-only
 
-Earlier vintage-heavy PokéWallet snapshot (kept for comparison).
+- `rarity_age_vs_price_modern.png` — median price by rarity + age vs price for ≤6y through Delta Reign
+
+## Earlier
+
+- `rarity_age_vs_price.png` — vintage-heavy snapshot

@@ -76,6 +76,16 @@ jupyter notebook analysis_modern_sets.ipynb
 **Figure:** [`figures/rarity_age_vs_price_modern.png`](figures/rarity_age_vs_price_modern.png)  
 **Caption:** For English main sets from the last ~6 years through Delta Reign, median current market price rises across rarity buckets, while age vs price is only weakly related.
 
+### Vintage vs modern comparison
+
+[`Comparison.ipynb`](Comparison.ipynb) overlays both cleaned tables in age vs log10 current-price scatters.
+
+- Vintage cards cluster near ~27 years; modern cards span ~0–6 years through Delta Reign.
+- Within each set, points stack vertically (shared set age) while prices vary; higher-rarity points sit higher on the price axis.
+- Trend lines within each cohort are nearly flat / weakly positive—again suggesting **rarity** (and set composition) matter more than age alone for current market value.
+
+Figures: [`figures/compare_age_vs_price_old_new.png`](figures/compare_age_vs_price_old_new.png), [`figures/compare_age_vs_price_panels.png`](figures/compare_age_vs_price_panels.png), [`figures/compare_age_vs_price_by_rarity.png`](figures/compare_age_vs_price_by_rarity.png).
+
 ### Earlier vintage snapshot (context)
 
 The 2026-11-16 pull was almost all 20+ year-old WOTC-era cards, so it could not compare old vs new eras. Kept in the repo for transparency; the modern window above is the better test of the age question.
