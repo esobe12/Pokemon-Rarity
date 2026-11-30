@@ -9,9 +9,11 @@
 | Path | Purpose |
 |------|---------|
 | [`proposal.md`](proposal.md) | Research proposal |
+| [`Comparison Top 5.ipynb`](Comparison%20Top%205.ipynb) | Top-5-per-set vintage vs modern comparison |
+| [`Comparison.ipynb`](Comparison.ipynb) | Full-cohort vintage vs modern scatters |
 | [`analysis_modern_sets.ipynb`](analysis_modern_sets.ipynb) | Modern-sets analysis (last ~6 years → Delta Reign) |
 | [`analysis.ipynb`](analysis.ipynb) | Earlier PokéWallet notebook |
-| [`figures/rarity_age_vs_price_modern.png`](figures/rarity_age_vs_price_modern.png) | Main modern-sets figure |
+| [`figures/top5_age_vs_price.png`](figures/top5_age_vs_price.png) | Top-5 cards: age vs log price |
 | [`data/`](data/) | Raw snapshots, cleaned tables, samples, dictionary |
 | [`report.md`](report.md) | Written report draft |
 | [`requirements.txt`](requirements.txt) | Python dependencies |
@@ -76,7 +78,31 @@ jupyter notebook analysis_modern_sets.ipynb
 **Figure:** [`figures/rarity_age_vs_price_modern.png`](figures/rarity_age_vs_price_modern.png)  
 **Caption:** For English main sets from the last ~6 years through Delta Reign, median current market price rises across rarity buckets, while age vs price is only weakly related.
 
-### Vintage vs modern comparison
+### Top 5 cards per set (vintage vs modern)
+
+[`Comparison Top 5.ipynb`](Comparison%20Top%205.ipynb) keeps only the **5 highest `market_price_usd` cards in each set**, then compares cohorts on age, rarity, and price. Table: [`data/processed/top5_by_set_comparison.csv`](data/processed/top5_by_set_comparison.csv) (80 rows: 25 vintage + 55 modern).
+
+| Cohort | n (top-5 cards) | Median price (USD) | Mean set age (years) | Spearman age vs price |
+|--------|-----------------|--------------------|----------------------|------------------------|
+| Vintage | 25 | 208.87 | 27.5 | −0.03 |
+| Modern | 55 | 26.88 | 3.0 | 0.12 |
+
+**Rarity mix among top-5 cards (%):**
+
+| Rarity bucket | Vintage | Modern |
+|---------------|---------|--------|
+| Rare | 76.0 | 5.5 |
+| Ultra+ | 12.0 | 38.2 |
+| Secret/Special | 8.0 | 56.4 |
+| Common | 4.0 | 0.0 |
+
+- Vintage chase cards are mostly labeled **Rare** (WOTC-era holos); modern chase cards are mostly **Secret/Special** and **Ultra+**.
+- Vintage top-5 medians are much higher (~$209 vs ~$27), but **within each cohort** age vs price stays weak—so the old-vs-new gap is more about era/set composition and rarity labeling than “years alone.”
+- Highest in this slice: Shadowless Charizard (~$2,172), followed by other vintage holos and modern alt-art secrets (e.g. Gengar VMAX AA Secret ~$993).
+
+Figures: [`figures/top5_age_vs_price.png`](figures/top5_age_vs_price.png), [`figures/top5_rarity_mix.png`](figures/top5_rarity_mix.png).
+
+### Full-cohort vintage vs modern scatters
 
 [`Comparison.ipynb`](Comparison.ipynb) overlays both cleaned tables in age vs log10 current-price scatters.
 
@@ -94,5 +120,7 @@ The 2026-11-16 pull was almost all 20+ year-old WOTC-era cards, so it could not 
 
 ```bash
 pip install -r requirements.txt
-jupyter notebook analysis_modern_sets.ipynb
+jupyter notebook "Comparison Top 5.ipynb"
+# or: jupyter notebook Comparison.ipynb
+# or: jupyter notebook analysis_modern_sets.ipynb
 ```

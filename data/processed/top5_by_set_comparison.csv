@@ -1,0 +1,81 @@
+cohort,set_code,set_name,rank_in_set,card_name,rarity,rarity_bucket,age_years,market_price_usd
+Modern,CRZ,Crown Zenith,1,Pikachu (Secret),Secret Rare,Secret/Special,3.86,33.89
+Modern,CRZ,Crown Zenith,2,Radiant Charizard,Radiant Rare,Rare,3.86,13.52
+Modern,CRZ,Crown Zenith,3,Elesa's Sparkle (Full Art),Ultra Rare,Ultra+,3.86,13.44
+Modern,CRZ,Crown Zenith,4,Snorlax,Rare,Rare,3.86,12.32
+Modern,CRZ,Crown Zenith,5,Rayquaza VMAX (101),Ultra Rare,Ultra+,3.86,11.77
+Modern,DLR,Delta Reign,1,Mega Rayquaza ex - 138/103,Special Illustration Rare,Secret/Special,0.07,300.0
+Modern,DLR,Delta Reign,2,Mega Rayquaza ex - 141/103,Mega Hyper Rare,Secret/Special,0.07,207.88
+Modern,DLR,Delta Reign,3,Raikou ex,Special Illustration Rare,Secret/Special,0.07,99.36
+Modern,DLR,Delta Reign,4,Mega Golurk ex - 137/103,Special Illustration Rare,Secret/Special,0.07,32.57
+Modern,DLR,Delta Reign,5,Zinnia's Trust - 140/103,Special Illustration Rare,Secret/Special,0.07,31.42
+Modern,DRI,SV10: Destined Rivals,1,Ethan's Ho-Oh ex - 039/182,Double Rare,Ultra+,1.5,0.9
+Modern,DRI,SV10: Destined Rivals,2,Steven's Metagross ex,Double Rare,Ultra+,1.5,0.87
+Modern,DRI,SV10: Destined Rivals,3,Team Rocket's Moltres ex,Double Rare,Ultra+,1.5,0.61
+Modern,DRI,SV10: Destined Rivals,4,Marnie's Grimmsnarl ex,Double Rare,Ultra+,1.5,0.59
+Modern,DRI,SV10: Destined Rivals,5,Arboliva ex,Double Rare,Ultra+,1.5,0.56
+Modern,OBF,SV03: Obsidian Flames,1,Ninetales -199/197,Illustration Rare,Secret/Special,3.3,31.41
+Modern,OBF,SV03: Obsidian Flames,2,Cleffa - 202/197,Illustration Rare,Secret/Special,3.3,26.91
+Modern,OBF,SV03: Obsidian Flames,3,Gloom - 198/197,Illustration Rare,Secret/Special,3.3,18.72
+Modern,OBF,SV03: Obsidian Flames,4,Scizor - 205/197,Illustration Rare,Secret/Special,3.3,10.85
+Modern,OBF,SV03: Obsidian Flames,5,Houndour - 204/197,Illustration Rare,Secret/Special,3.3,9.82
+Modern,PAR,SV04: Paradox Rift,1,Mewtwo ex,Double Rare,Ultra+,3.07,2.9
+Modern,PAR,SV04: Paradox Rift,2,Garchomp ex - 038/182,Double Rare,Ultra+,3.07,0.81
+Modern,PAR,SV04: Paradox Rift,3,Toxtricity ex,Double Rare,Ultra+,3.07,0.76
+Modern,PAR,SV04: Paradox Rift,4,Froslass ex - 003/182,Double Rare,Ultra+,3.07,0.71
+Modern,PAR,SV04: Paradox Rift,5,Golisopod ex - 050/182,Double Rare,Ultra+,3.07,0.7
+Modern,PBL,Pitch Black,1,Mega Darkrai ex - 116/084,Special Illustration Rare,Secret/Special,0.45,135.52
+Modern,PBL,Pitch Black,2,Mega Darkrai ex - 120/084,Mega Hyper Rare,Secret/Special,0.45,119.71
+Modern,PBL,Pitch Black,3,Morpeko ex - 117/084,Special Illustration Rare,Secret/Special,0.45,57.58
+Modern,PBL,Pitch Black,4,Mega Zeraora ex - 114/084,Special Illustration Rare,Secret/Special,0.45,34.27
+Modern,PBL,Pitch Black,5,Mega Chandelure ex - 115/084,Special Illustration Rare,Secret/Special,0.45,26.88
+Modern,SSP,SV08: Surging Sparks,1,Pikachu ex - 238/191,Special Illustration Rare,Secret/Special,2.06,204.67
+Modern,SSP,SV08: Surging Sparks,2,Latias ex - 239/191,Special Illustration Rare,Secret/Special,2.06,152.31
+Modern,SSP,SV08: Surging Sparks,3,Milotic ex - 237/191,Special Illustration Rare,Secret/Special,2.06,93.39
+Modern,SSP,SV08: Surging Sparks,4,Hydreigon ex - 240/191,Special Illustration Rare,Secret/Special,2.06,28.02
+Modern,SSP,SV08: Surging Sparks,5,Durant ex - 236/191,Special Illustration Rare,Secret/Special,2.06,25.5
+Modern,SVI,SV01: Scarlet & Violet Base Set,1,Gardevoir ex - 245/198,Special Illustration Rare,Secret/Special,3.67,55.32
+Modern,SVI,SV01: Scarlet & Violet Base Set,2,Fidough - 213/198,Illustration Rare,Secret/Special,3.67,21.23
+Modern,SVI,SV01: Scarlet & Violet Base Set,3,Miraidon ex - 244/198,Special Illustration Rare,Secret/Special,3.67,17.52
+Modern,SVI,SV01: Scarlet & Violet Base Set,4,Miriam - 251/198,Special Illustration Rare,Secret/Special,3.67,15.88
+Modern,SVI,SV01: Scarlet & Violet Base Set,5,Dondozo - 207/198,Illustration Rare,Secret/Special,3.67,12.1
+Modern,SWSH06,SWSH06: Chilling Reign,1,Blaziken VMAX (Alternate Art Secret),Secret Rare,Secret/Special,5.45,363.3
+Modern,SWSH06,SWSH06: Chilling Reign,2,Galarian Moltres V (Alternate Full Art),Ultra Rare,Ultra+,5.45,218.96
+Modern,SWSH06,SWSH06: Chilling Reign,3,Galarian Slowking V (Alternate Full Art),Ultra Rare,Ultra+,5.45,109.77
+Modern,SWSH06,SWSH06: Chilling Reign,4,Zeraora V (Alternate Full Art),Ultra Rare,Ultra+,5.45,89.7
+Modern,SWSH06,SWSH06: Chilling Reign,5,Galarian Articuno V (Alternate Full Art),Ultra Rare,Ultra+,5.45,62.78
+Modern,SWSH08,SWSH08: Fusion Strike,1,Gengar VMAX (Alternate Art Secret),Secret Rare,Secret/Special,5.05,992.51
+Modern,SWSH08,SWSH08: Fusion Strike,2,Espeon VMAX (Alternate Art Secret),Secret Rare,Secret/Special,5.05,327.02
+Modern,SWSH08,SWSH08: Fusion Strike,3,Mew VMAX (Alternate Art Secret),Secret Rare,Secret/Special,5.05,218.34
+Modern,SWSH08,SWSH08: Fusion Strike,4,Mew V (Alternate Full Art),Ultra Rare,Ultra+,5.05,93.1
+Modern,SWSH08,SWSH08: Fusion Strike,5,Mew VMAX (Secret),Secret Rare,Secret/Special,5.05,88.4
+Modern,SWSH12,SWSH12: Silver Tempest,1,Lugia V,Ultra Rare,Ultra+,4.05,13.28
+Modern,SWSH12,SWSH12: Silver Tempest,2,Lugia VSTAR,Ultra Rare,Ultra+,4.05,5.87
+Modern,SWSH12,SWSH12: Silver Tempest,3,Ho-Oh V,Ultra Rare,Ultra+,4.05,2.83
+Modern,SWSH12,SWSH12: Silver Tempest,4,Alolan Vulpix VSTAR,Ultra Rare,Ultra+,4.05,2.33
+Modern,SWSH12,SWSH12: Silver Tempest,5,Radiant Jirachi,Radiant Rare,Rare,4.05,2.27
+Vintage,BS,Base Set,1,Charizard,Holo Rare,Rare,27.85,987.13
+Vintage,BS,Base Set,2,Blastoise,Holo Rare,Rare,27.85,234.49
+Vintage,BS,Base Set,3,Venusaur,Holo Rare,Rare,27.85,138.16
+Vintage,BS,Base Set,4,Mewtwo,Holo Rare,Rare,27.85,85.05
+Vintage,BS,Base Set,5,Alakazam,Holo Rare,Rare,27.85,76.15
+Vintage,BS2,Base Set 2,1,Charizard,Holo Rare,Rare,26.72,513.67
+Vintage,BS2,Base Set 2,2,Mewtwo,Holo Rare,Rare,26.72,164.62
+Vintage,BS2,Base Set 2,3,Blastoise,Holo Rare,Rare,26.72,153.23
+Vintage,BS2,Base Set 2,4,Venusaur,Holo Rare,Rare,26.72,117.47
+Vintage,BS2,Base Set 2,5,Gyarados,Holo Rare,Rare,26.72,61.82
+Vintage,BSS,Base Set (Shadowless),1,Charizard,Holo Rare,Rare,27.85,2172.24
+Vintage,BSS,Base Set (Shadowless),2,Venusaur,Holo Rare,Rare,27.85,1000.0
+Vintage,BSS,Base Set (Shadowless),3,Blastoise,Holo Rare,Rare,27.85,896.06
+Vintage,BSS,Base Set (Shadowless),4,Raichu,Holo Rare,Rare,27.85,550.0
+Vintage,BSS,Base Set (Shadowless),5,Pikachu (Red Cheeks),Common,Common,27.85,510.95
+Vintage,FO,Fossil,1,Gengar (5),Holo Rare,Rare,27.1,725.0
+Vintage,FO,Fossil,2,Dragonite (4),Holo Rare,Rare,27.1,629.05
+Vintage,FO,Fossil,3,Zapdos (15),Holo Rare,Rare,27.1,246.79
+Vintage,FO,Fossil,4,Lapras (10),Holo Rare,Rare,27.1,244.14
+Vintage,FO,Fossil,5,Raichu (14),Holo Rare,Rare,27.1,208.87
+Vintage,SM01,SM Base Set,1,Umbreon GX (Secret),Secret Rare,Secret/Special,27.85,121.89
+Vintage,SM01,SM Base Set,2,Espeon GX (Secret),Secret Rare,Secret/Special,27.85,55.17
+Vintage,SM01,SM Base Set,3,Umbreon GX (Full Art),Ultra Rare,Ultra+,27.85,50.45
+Vintage,SM01,SM Base Set,4,Lillie (Full Art),Ultra Rare,Ultra+,27.85,39.06
+Vintage,SM01,SM Base Set,5,Espeon GX (Full Art),Ultra Rare,Ultra+,27.85,31.54

@@ -1,6 +1,11 @@
 # Figures
 
-## Comparison (vintage vs modern)
+## Top 5 per set (vintage vs modern)
+
+- `top5_age_vs_price.png` — age vs log10 price for the 5 highest-priced cards in each set
+- `top5_rarity_mix.png` — rarity-bucket mix among those top-5 cards, by cohort
+
+## Comparison (full cohorts)
 
 - `compare_age_vs_price_old_new.png` — combined age vs log-price scatter by cohort
 - `compare_age_vs_price_panels.png` — within-cohort scatters with trend lines
