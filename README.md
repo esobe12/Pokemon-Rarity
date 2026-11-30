@@ -100,7 +100,7 @@ jupyter notebook analysis_modern_sets.ipynb
 - Vintage top-5 medians are much higher (~$209 vs ~$27), but **within each cohort** age vs price stays weak—so the old-vs-new gap is more about era/set composition and rarity labeling than “years alone.”
 - Highest in this slice: Shadowless Charizard (~$2,172), followed by other vintage holos and modern alt-art secrets (e.g. Gengar VMAX AA Secret ~$993).
 
-Figures: [`figures/top5_scatter_by_cohort.png`](figures/top5_scatter_by_cohort.png), [`figures/top5_age_vs_price.png`](figures/top5_age_vs_price.png), [`figures/top5_rarity_mix.png`](figures/top5_rarity_mix.png).
+Figures: [`figures/top5_scatter_by_rarity.png`](figures/top5_scatter_by_rarity.png), [`figures/top5_age_vs_price.png`](figures/top5_age_vs_price.png), [`figures/top5_rarity_mix.png`](figures/top5_rarity_mix.png).
 
 ### Full-cohort vintage vs modern scatters
 
