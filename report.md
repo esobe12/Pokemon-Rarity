@@ -50,15 +50,13 @@ Cleaning kept card products only (excluded sealed), required identifiers, name, 
 
 Collection used `GET /sets` to list expansions, then filtered to English main sets in the target windows and paged `GET /search?q=<set_code>` for card rows with prices. Scripts and notebooks encode polite pauses and status checks (`collect.py` / `clean.py` for the earlier TCGdex path; PokéWallet workflows in `analysis.ipynb`, `PokeData-1.ipynb`, and `analysis_modern_sets.ipynb`).
 
-Analysis steps:
+To compare different rarity systems, I grouped labels into Common, Uncommon, Rare, Ultra+, Secret/Special, and Other. I calculated median prices rather than relying on means because a small number of unusually expensive cards can distort averages. I also grouped modern cards into age bands and compared their median prices.
 
-1. **Describe** counts by set, rarity bucket, and age band.
-2. **Compare medians** of `market_price_usd` by rarity bucket and by age band (robust to extreme chase outliers relative to means).
-3. **Correlate** age and price with Spearman rank correlation (and, in places, age versus log10 price) because prices are skewed.
-4. **Visualize** median price by rarity, age-versus-log-price scatters, and vintage-versus-modern overlays (`figures/`).
-5. **Chase-card slice:** for each set, keep the five highest `market_price_usd` rows and compare cohorts on price, age, and rarity mix (`Comparison Top 5.ipynb`, `data/processed/top5_by_set_comparison.csv`).
+Spearman rank correlation was used to measure the direction and strength of the monotonic association between age and price. A coefficient near zero indicates little rank association, while positive values indicate that older cards tend to rank higher in price. Scatterplots use base-10 logarithmic prices to make both inexpensive and expensive cards visible. For example, a log price of 2 corresponds to $100 and a log price of 3 corresponds to $1,000.
 
-Notebooks intended for graders to open with visible output include `Comparison Top 5.ipynb`, `Comparison.ipynb`, and `analysis.ipynb` / `PokeData-1.ipynb`. Dependency list: `requirements.txt`. Setup uses a local `.env` copied from `.env.example`.
+Finally, I selected the five highest-priced cards from each set, producing a subset of 80 cards. This allowed me to examine chase cards separately from the broader market. The analysis is documented in [`analysis_modern_sets.ipynb`](analysis_modern_sets.ipynb), [`Comparison.ipynb`](Comparison.ipynb), and [`Comparison Top 5.ipynb`](Comparison%20Top%205.ipynb).
+
+Dependency list: `requirements.txt`. Setup uses a local `.env` copied from `.env.example`.
 
 ## Findings
 
