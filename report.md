@@ -44,11 +44,11 @@ Raw JSON responses, samples, and a data dictionary live under `data/raw_pokewall
 
 ### Cleaning rules
 
-Cleaning kept card products only (excluded sealed), required identifiers, name, set, rarity, a parseable release date, and a positive TCGPlayer `market_price`. When multiple finish variants appeared, the highest positive market price was preferred. Derived fields include `age_years` (years from set release to the reference/collection date), `rarity_bucket` (Common, Uncommon, Rare, Ultra+, Secret/Special, Other), and `era` age bands for modern tables.
+The data cleaning process excluded graded cards, sealed products, and invalid records. Each card was required to have a valid identifier, name, set, rarity, release date, and positive TCGPlayer `market_price`. When multiple finish variants were available, the highest positive market price was selected.
 
-Graded cards, sealed products, and invalid records were excluded. The cleaned data and raw snapshots are available in the repository's [`data` directory](data/).
+Additional variables were created for the analysis, including `age_years` (years since the set's release), `rarity_bucket` (Common, Uncommon, Rare, Ultra+, Secret/Special, and Other), and `era` (age-based categories for modern cards). Both the raw and cleaned datasets are available in the repository's [`data` directory](https://github.com/esobe12/Pokemon-Rarity/tree/main/data).
 
-Only public catalog and market information was used. No personal buyer or seller information was collected. API credentials were excluded from the repository, and requests were spaced to reduce unnecessary load on the service.
+To address ethical considerations, this study relied exclusively on publicly available card catalog and market pricing information. No personal buyer or seller information was collected. API credentials were kept private, and requests were spaced out to minimize unnecessary strain on the service.
 
 ## Methods
 
