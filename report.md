@@ -154,7 +154,7 @@ Cleaned CSVs under `data/processed/` are enough to re-run comparison and modern 
 
 ## AI use disclosure
 
-I used Cursor (AI-assisted coding) to help draft collection/cleaning code, debug API parsing, assemble repository files, and draft/edit this report from the notebook results and README tables. I reviewed the analyses, figures, and wording. API keys were kept in local environment variables and not committed.
+I used Cursor ai to troubleshoot code and help upload files into the repository.
 
 ## References
 

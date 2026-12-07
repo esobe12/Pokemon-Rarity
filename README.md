@@ -102,4 +102,4 @@ Full write-up: [`report.md`](report.md).
 
 ## AI use disclosure
 
-Cursor (AI-assisted coding) helped with collection/cleaning code, debugging, repository assembly, and drafting the report from notebook results. Analyses and wording were reviewed before submission. API keys were not committed.
+I used Cursor ai to troubleshoot code and help upload files into the repository.

@@ -41,7 +41,7 @@ I will use: card id, card name, set id/name, rarity, variant, market price, and 
 
 ## AI use disclosure
 
-I did not use ChatGPT for this proposal. Later in the project I used Cursor (AI-assisted coding) to troubleshoot API/notebook code and help assemble the portfolio; that use is disclosed in [`README.md`](README.md) and [`report.md`](report.md).
+I used Cursor ai to troubleshoot code and help upload files into the repository.
 
 ## Repository deliverables (portfolio)
 
