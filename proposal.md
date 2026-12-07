@@ -16,8 +16,8 @@ I will explore whether cards from older sets have higher prices and whether rari
 
 ### Sources
 
-- **Primary (planned):** [Scrydex Pokémon TCG API](https://scrydex.com) — [API reference](https://scrydex.com/docs/pokemon/api-reference). Endpoint for English cards: `https://api.scrydex.com/pokemon/v1/en/cards`. Scrydex provides card IDs, names, rarity, release dates, language, and prices when requested. Access requires an API key.
-- **Alternate / possible primary:** [pokewallet.io](https://pokewallet.io/api-docs) (free tier). Connected to TCGPlayer for real-time prices; over 50k cards on file, plus sealed-product prices. Useful for follow-up questions as well.
+- **Primary (used in the final project):** [pokewallet.io](https://pokewallet.io/api-docs) (free tier). Connected to TCGPlayer for real-time prices; over 50k cards on file, plus sealed-product prices. Chosen for cost and workable rate limits.
+- **Alternate (considered in the original proposal):** [Scrydex Pokémon TCG API](https://scrydex.com) — [API reference](https://scrydex.com/docs/pokemon/api-reference). Endpoint for English cards: `https://api.scrydex.com/pokemon/v1/en/cards`. Paid membership; not used for the final snapshots.
 
 ### Methods
 
@@ -41,14 +41,14 @@ I will use: card id, card name, set id/name, rarity, variant, market price, and 
 
 ## AI use disclosure
 
-I did not use ChatGPT for this proposal. I may use it later to troubleshoot code as the research begins; any such use will be annotated (where and how).
+I did not use ChatGPT for this proposal. Later in the project I used Cursor (AI-assisted coding) to troubleshoot API/notebook code and help assemble the portfolio; that use is disclosed in [`README.md`](README.md) and [`report.md`](report.md).
 
 ## Repository deliverables (portfolio)
 
 | Path | Role |
 |------|------|
-| [`README.md`](README.md) | Project overview and section placeholders |
-| [`analysis.ipynb`](analysis.ipynb) | Data collection and analysis notebook |
-| [`report.md`](report.md) | Written report (or link to a final PDF) |
+| [`README.md`](README.md) | Project overview, setup, data provenance |
+| [`Comparison Top 5.ipynb`](Comparison%20Top%205.ipynb) | Analysis notebook with visible outputs |
+| [`report.md`](report.md) | Written report (~2,000–3,000 words) |
 | [`data/`](data/) | Datasets and data documentation |
 | [`Pokemon_Research.pdf`](Pokemon_Research.pdf) | Original proposal PDF |
