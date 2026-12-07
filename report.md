@@ -156,7 +156,7 @@ If I continued this project, I would collect historical prices for the same card
 
 ## Conclusion
 
-This project examined the relationship between Pokémon card rarity, age, and current market value using 2,319 records across vintage and modern sets. The results show that modern rarity categories have substantial differences in median price, while the relationship between age and price within the modern sample is weak. Vintage chase cards have higher median prices than modern chase cards in the selected sets, but the within-cohort correlations do not support age as a strong standalone indicator of value.
+This project examined the relationship between Pokémon card rarity, age, and current market value using 2,319 records (568 vintage and 1,751 modern) across vintage and modern sets. The results show that modern rarity categories have substantial differences in median price, while the relationship between age and price within the modern sample is weak. Vintage chase cards have higher median prices than modern chase cards in the selected sets, but the within-cohort correlations do not support age as a strong standalone indicator of value.
 
 Overall, rarity provides a clearer descriptive signal of modern card prices than age alone. Release era and changing rarity classifications are also important when interpreting vintage cards. The findings do not establish causation or predict future appreciation, but they offer a data-driven way for collectors and buyers to understand the limitations of judging a card's value solely by how old it is.
 
