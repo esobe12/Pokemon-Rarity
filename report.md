@@ -154,7 +154,7 @@ Cleaned CSVs under `data/processed/` are enough to re-run comparison and modern 
 
 ## AI use disclosure
 
-I used Cursor ai to troubleshoot code and help upload files into the repository.
+I used Cursor AI to assist with troubleshooting code and uploading files to this repository.
 
 ## References
 
