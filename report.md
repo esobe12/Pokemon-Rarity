@@ -74,7 +74,11 @@ In the modern cleaned table (n = 1,751), median current market prices by rarity 
 
 Common through Rare sit near pocket-change medians. Ultra+ jumps to about $1.34, and Secret/Special to about $7.78. That ladder matches the everyday experience of opening modern packs: most cards are cheap; a thin upper tier carries most of the “hit” value.
 
-Age bands within the same modern window tell a flatter story. Medians by band were roughly $0.27 (under 1 year), $0.28 (1–3 years), $0.30 (3–5 years), and $0.36–$0.37 (5–6 years). Spearman correlation of age versus price was about **0.22**—a weak positive association, not a strong age premium. The companion figure `figures/rarity_age_vs_price_modern.png` shows the rarity step clearly and a noisy age-versus-price cloud.
+Age bands within the same modern window tell a flatter story. Medians by band were roughly $0.27 (under 1 year), $0.28 (1–3 years), $0.30 (3–5 years), and $0.36–$0.37 (5–6 years). Spearman correlation of age versus price was about **0.22**—a weak positive association, not a strong age premium.
+
+![Figure 1. Modern sets: median price by rarity and age vs log price](figures/rarity_age_vs_price_modern.png)
+
+**Figure 1.** For English main sets from the last ~6 years through Delta Reign, median current market price rises across rarity buckets, while age vs price is only weakly related.
 
 Interpretation: within English main sets released in the last ~six years through Delta Reign, **rarity associates with current market value much more clearly than age**. That is consistent with the proposal’s prior expectation.
 
@@ -82,9 +86,25 @@ Interpretation: within English main sets released in the last ~six years through
 
 The 568-card vintage-heavy table is dominated by ~27-year-old WOTC-era sets plus SM Base Set. Median prices by bucket show a large Rare median (about $27.70) relative to Common/Uncommon (under $2), reflecting how early “Rare” holos function as chase cards in collector language. Spearman age versus price in this snapshot is essentially null (about −0.01), which is unsurprising when almost all cards share a narrow old age range. This pull alone cannot answer whether “older is more valuable” across eras; it mainly shows within-era rarity structure and supplies vintage rows for comparison notebooks.
 
+![Figure 2. Vintage-heavy snapshot: rarity and age vs price](figures/rarity_age_vs_price.png)
+
+**Figure 2.** Vintage-heavy PokéWallet snapshot: median price by rarity bucket and age vs log10 market price.
+
 ### Full-cohort vintage versus modern scatters
 
 `Comparison.ipynb` overlays both cleaned tables in age-versus-log10-price space. Vintage points cluster near ~27 years; modern points span ~0–6 years. Because age is defined at set level, cards from the same set form vertical stacks: shared age, different prices. Higher rarity points tend to sit higher on the log-price axis. Trend lines within each cohort are nearly flat or only weakly positive. The visual message matches the tables: **era and rarity structure matter; years-since-release alone do not draw a steep slope inside each cohort**.
+
+![Figure 3. Vintage vs modern age–price scatter](figures/compare_age_vs_price_old_new.png)
+
+**Figure 3.** Combined age vs log10 current market price, colored by cohort (vintage vs modern).
+
+![Figure 4. Within-cohort age–price panels](figures/compare_age_vs_price_panels.png)
+
+**Figure 4.** Side-by-side cohort scatters with trend lines.
+
+![Figure 5. Age vs price colored by rarity](figures/compare_age_vs_price_by_rarity.png)
+
+**Figure 5.** Age vs log10 price with points colored by rarity bucket.
 
 ### Top five cards per set
 
@@ -106,7 +126,15 @@ Rarity mix among those top-five cards sharpens the labeling story:
 | Secret/Special | 8.0 | 56.4 |
 | Common | 4.0 | 0.0 |
 
-Vintage chase cards are mostly **Rare** (including holo rares). Modern chase cards are mostly **Secret/Special** and **Ultra+**. Figures `figures/top5_age_vs_price.png` and `figures/top5_rarity_mix.png` summarize age-versus-price for this slice and the rarity mix. Extreme examples in the table include Shadowless Charizard near $2,000+ and modern alternate-art secrets near $1,000—illustrative tails, not the medians.
+Vintage chase cards are mostly **Rare** (including holo rares). Modern chase cards are mostly **Secret/Special** and **Ultra+**. Extreme examples in the table include Shadowless Charizard near $2,000+ and modern alternate-art secrets near $1,000—illustrative tails, not the medians.
+
+![Figure 6. Top 5 cards per set: age vs price](figures/top5_age_vs_price.png)
+
+**Figure 6.** Top five highest-priced cards in each set: age vs log10 market price by cohort.
+
+![Figure 7. Rarity mix among top-5 cards](figures/top5_rarity_mix.png)
+
+**Figure 7.** Rarity-bucket mix among top-five cards per set, vintage vs modern.
 
 ## Discussion
 
