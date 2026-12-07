@@ -140,25 +140,19 @@ Vintage chase cards are mostly **Rare** (including holo rares). Modern chase car
 
 ### What the results support
 
-Across the modern full table, the vintage reference table, the overlay scatters, and the top-five slice, the same qualitative pattern appears: **printed rarity (and the modern rarity ladder) lines up with higher current market prices; age alone does not.** That supports the proposal’s expected direction and undercuts a simple nostalgia story that “older cards are always worth more” when the comparison is current catalog market price across many cards.
-
-The top-five results add an important nuance. Vintage chase medians are much higher than modern chase medians in these snapshots, so era still matters for the **upper tail**. The mechanism is unlikely to be “years elapsed” as a continuous dial within a cohort; it is more plausible as demand for iconic early holos, supply surviving in the market, and different scarcity labels. Modern sets manufacture chase value through special rarities rather than through the word “Rare” alone.
+The findings support my original expectation that rarity is associated with market value and that age alone is insufficient to explain price differences. A modern card does not necessarily become valuable simply because it is older. Similarly, vintage cards can have very different values despite being released around the same time. For collectors and shop owners, rarity and release era provide useful context, but neither guarantees a particular price.
 
 ### Limitations
 
-Several limits bound how far these claims travel:
+There are several limitations. First, the study uses market-price snapshots rather than historical price trajectories. It cannot determine whether individual cards appreciated or depreciated after release. Second, the selected sets do not cover every expansion, and the large age gap between the cohorts limits generalization to intermediate release periods. The vintage cohort also has a particularly narrow age range.
 
-1. **Snapshot, not history.** Prices are TCGPlayer market values at collection time. They do not reconstruct 1999 retail or pandemic-era spikes.
-2. **Ungraded catalog prices.** Graded gem-mint sales can dwarf raw market prices; condition and grading are out of scope.
-3. **Set sampling.** The modern window covers eleven English main expansions through Delta Reign, not every product ever printed. Promos, special collections, and Japanese exclusives are excluded by design.
-4. **Age is set-level.** Vertical scatter stacks are a feature of the measurement, not a plotting bug. Within-set price variation is mostly rarity and card identity, not age.
-5. **Rarity language drift.** Buckets are necessary for tables but imperfect. Collapsing Special Illustration Rare with Secret Rare into “Secret/Special” aids comparison but loses nuance.
-6. **API and rate limits.** Free-tier budgets and search pagination constrain coverage; some set searches return partial pages relative to a full set checklist.
-7. **Variant finishes.** Preferring the highest positive finish price makes chase holos visible but is not a complete multi-finish panel dataset.
+Third, card condition, character popularity, artwork, print quantities, actual pull rates, reprints, nostalgia, and consumer demand were not controlled. Rarity labels are not direct measurements of physical scarcity, and the same label can have different meanings across eras. Fourth, the two snapshots were collected on different dates, so short-term market movements may influence the comparison. TCGPlayer market prices should not be interpreted as guaranteed sale prices.
 
-### Implications
+The analysis is descriptive. Comparing medians and rank correlations does not isolate the effects of age and rarity while holding other variables constant. Selecting the top five cards also introduces a deliberate selection toward expensive cards, so those findings should not be generalized to all cards.
 
-For collectors comparing eras, rarity tier is a better first filter for expected bulk-versus-chase value than “how many years old is this set?” For anyone reading auction headlines, the modern Secret/Special ladder shows that new cards can also be expensive; age is not required for high prices, and high vintage prices in the top-five slice coexist with weak within-cohort age correlations.
+### Future work
+
+If I continued this project, I would collect historical prices for the same cards, include more expansions across intermediate years, and incorporate condition, character popularity, and supply information. A multivariable model could then help assess the separate associations of these factors with market price. I would also investigate whether particular Pokémon or artwork styles are associated with unusually high prices within the same rarity category.
 
 ## Conclusion
 
