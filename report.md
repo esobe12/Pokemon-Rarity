@@ -156,7 +156,9 @@ If I continued this project, I would collect historical prices for the same card
 
 ## Conclusion
 
-This project asked how Pokémon card rarity and age associate with current market value. Using PokéWallet snapshots of English cards—568 vintage-heavy rows and 1,751 modern rows through Delta Reign—I find a clear median price ladder by rarity in the modern window, only a weak age–price correlation there, and chase-card comparisons where vintage tops are costlier in dollars but still show little age gradient within cohort. Rarity mix among top cards differs by era: vintage chase language is mostly Rare; modern chase language is mostly Secret/Special and Ultra+. The results align with the proposal: **rarity matters more than age alone for present-day market value**, with era shaping which rarity labels carry the chase premium.
+This project examined the relationship between Pokémon card rarity, age, and current market value using 2,319 records across vintage and modern sets. The results show that modern rarity categories have substantial differences in median price, while the relationship between age and price within the modern sample is weak. Vintage chase cards have higher median prices than modern chase cards in the selected sets, but the within-cohort correlations do not support age as a strong standalone indicator of value.
+
+Overall, rarity provides a clearer descriptive signal of modern card prices than age alone. Release era and changing rarity classifications are also important when interpreting vintage cards. The findings do not establish causation or predict future appreciation, but they offer a data-driven way for collectors and buyers to understand the limitations of judging a card's value solely by how old it is.
 
 ## How to reproduce
 
