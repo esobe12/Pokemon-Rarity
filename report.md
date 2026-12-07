@@ -46,6 +46,10 @@ Raw JSON responses, samples, and a data dictionary live under `data/raw_pokewall
 
 Cleaning kept card products only (excluded sealed), required identifiers, name, set, rarity, a parseable release date, and a positive TCGPlayer `market_price`. When multiple finish variants appeared, the highest positive market price was preferred. Derived fields include `age_years` (years from set release to the reference/collection date), `rarity_bucket` (Common, Uncommon, Rare, Ultra+, Secret/Special, Other), and `era` age bands for modern tables.
 
+Graded cards, sealed products, and invalid records were excluded. The cleaned data and raw snapshots are available in the repository's [`data` directory](data/).
+
+Only public catalog and market information was used. No personal buyer or seller information was collected. API credentials were excluded from the repository, and requests were spaced to reduce unnecessary load on the service.
+
 ## Methods
 
 Collection used `GET /sets` to list expansions, then filtered to English main sets in the target windows and paged `GET /search?q=<set_code>` for card rows with prices. Scripts and notebooks encode polite pauses and status checks (`collect.py` / `clean.py` for the earlier TCGdex path; PokéWallet workflows in `analysis.ipynb`, `PokeData-1.ipynb`, and `analysis_modern_sets.ipynb`).
